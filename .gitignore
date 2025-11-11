@@ -1,0 +1,14 @@
+# dependencies
+frontend/node_modules/
+backend/node_modules/
+.env
+
+# build files
+dist/
+build/
+
+# uploads
+backend/uploads/
+
+# misc
+.DS_Store
